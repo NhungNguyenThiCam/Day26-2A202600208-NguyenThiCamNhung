@@ -1,113 +1,37 @@
----
-artifact: 03-takenotes — Quan sát cá nhân sau phần chia sẻ nhóm khác
-bai-tap: 3 — Quan sát + rút ra bài học (cá nhân)
-phase: Sau phần shareout của các nhóm
-time: 15 phút (xem deck slide 4 để biết khung giờ chính xác)
-input: Phần thuyết trình của ít nhất 2 nhóm khác trên lớp
-nop-cuoi: Có — file cuối Lab 3 (cá nhân)
----
+# 03 — Ghi chú quan sát & Phản hồi (Lab 3 - Cá nhân)
 
-# 03 — Take notes: quan sát + bài học cá nhân
-
-Đây là phần cá nhân. Sau khi nhóm bạn trình bày Lab 2 và nghe ít nhất 2 nhóm khác chia sẻ Analysis Report của họ, bạn ghi lại quan sát + bài học của riêng mình vào file này.
-
-Mục tiêu: rèn kỹ năng nghe, đối chiếu, và rút ra bài học từ phân tích của người khác — không chỉ từ phân tích của chính nhóm mình.
-
-Quy tắc khi viết:
-
-- Trích dẫn cụ thể tên sản phẩm + nhóm đã quan sát (không nói chung chung).
-- Bằng chứng yếu / lập luận lỏng cần chỉ rõ chỗ nào trong slide deck của nhóm khác.
-- Câu hỏi đặt cho nhóm khác phải gắn với bằng chứng cụ thể từ phần trình bày của họ.
+Mục tiêu: Ghi lại các quan sát từ buổi trình bày Lab 2 của các nhóm khác để rút ra bài học về chiến lược sản phẩm AI cho bản thân.
 
 ---
 
-## Thông tin
-
-- **Mã học viên**: A20-XXXXX
-- **Họ tên**: [...]
-- **Ngày**: 2026-05-14
-- **Nhóm Lab 2 của tôi**: [Sản phẩm A vs Sản phẩm B trong ngành ___]
-
----
-
-## Phần 1 — Nhóm đã quan sát (≥ 2 nhóm khác)
-
-| # | Tên nhóm / mã 2 học viên | Ngành | 2 sản phẩm họ test |
-|---|---|---|---|
-| 1 | [...] | [...] | [...] vs [...] |
-| 2 | [...] | [...] | [...] vs [...] |
-| 3 | (tuỳ chọn) [...] | [...] | [...] vs [...] |
+## 1. Nhóm Quan Sát 1 (Sẽ điền khi nghe trình bày)
+- **Tên nhóm / Sản phẩm**: ...
+- **Ngành chọn**: ... (Tìm kiếm / Lập trình / Viết lách / Nghiên cứu)
+- **Cặp sản phẩm so sánh**: ...
+- **Điểm hay nhất trong bài phân tích của bạn**:
+    - (Ví dụ: Cách bạn tìm được số liệu doanh thu của startup X rất thuyết phục...)
+- **Điểm bạn thấy còn thiếu sót hoặc có thể làm tốt hơn**:
+    - (Ví dụ: Phần Product Moment chưa chỉ rõ được sự khác biệt giữa AI-native và AI-added...)
+- **Câu hỏi bạn đã đặt cho nhóm (hoặc định đặt)**: ...
 
 ---
 
-## Phần 2 — Điều thấy hay từ nhóm khác
-
-Góc nhìn / framework / case study mà nhóm khác đưa ra mà nhóm mình chưa nghĩ tới.
-
-**Quan sát 1** (từ nhóm: [...]):
-
-- Cụ thể họ đưa ra: [...]
-- Vì sao tôi thấy hay: [...]
-
-**Quan sát 2** (từ nhóm: [...]):
-
-- Cụ thể họ đưa ra: [...]
-- Vì sao tôi thấy hay: [...]
+## 2. Nhóm Quan Sát 2 (Sẽ điền khi nghe trình bày)
+- **Tên nhóm / Sản phẩm**: ...
+- **Ngành chọn**: ...
+- **Cặp sản phẩm so sánh**: ...
+- **Điểm hay nhất**: ...
+- **Điểm cần cải thiện**: ...
+- **Câu hỏi**: ...
 
 ---
 
-## Phần 3 — Điểm yếu / chỗ chưa thuyết phục
+## 3. Tổng kết & Bài học rút ra cho bản thân (Có thể nháp trước)
 
-Bằng chứng yếu, lập luận lỏng, framework dùng sai. Chỉ rõ chỗ nào trong slide deck của nhóm khác.
+### Bài học về Chiến lược sản phẩm AI (Product Judgment)
+- **Hào dữ liệu (Data Moat) là chưa đủ**: Qua case Chegg và các bài thuyết trình, mình nhận thấy hào dữ liệu tĩnh rất dễ bị AI phá vỡ. Quan trọng là "Interaction Moat" (Hào dựa trên quy trình tương tác).
+- **Tốc độ vỡ Fit (Fit Collapse)** trong kỷ nguyên AI nhanh hơn nhiều so với phần mềm truyền thống.
 
-**Điểm yếu 1** (từ nhóm: [...]):
-
-- Cụ thể: [...]
-- Bằng chứng gì còn thiếu: [...]
-- Tôi sẽ đề xuất họ làm thêm gì: [...]
-
-**Điểm yếu 2** (từ nhóm: [...]):
-
-- Cụ thể: [...]
-- Bằng chứng gì còn thiếu: [...]
-- Tôi sẽ đề xuất họ làm thêm gì: [...]
-
----
-
-## Phần 4 — Câu hỏi đặt cho nhóm khác
-
-Câu hỏi gắn với bằng chứng cụ thể, không hỏi chung chung.
-
-- Cho nhóm [...]: [...]
-- Cho nhóm [...]: [...]
-- (Tuỳ chọn) Cho nhóm [...]: [...]
-
----
-
-## Phần 5 — Điều tôi rút ra cho bản thân
-
-Bài học cụ thể tôi sẽ áp dụng vào lần phân tích sản phẩm AI tiếp theo. Không viết câu chung chung như "tôi học được nhiều" — cụ thể về phương pháp, bằng chứng, hoặc framework.
-
-**Bài học 1**:
-
-- Tôi sẽ làm khác lần sau: [...]
-- Lý do: [...]
-
-**Bài học 2**:
-
-- Tôi sẽ làm khác lần sau: [...]
-- Lý do: [...]
-
-**Bài học 3** (tuỳ chọn):
-
-- [...]
-
----
-
-## Checklist trước khi nộp
-
-- [ ] Phần 1 ghi rõ ≥ 2 nhóm đã quan sát (mã 2 học viên + ngành + sản phẩm).
-- [ ] Phần 2 có ≥ 2 quan sát hay, gắn với nhóm cụ thể.
-- [ ] Phần 3 có ≥ 2 điểm yếu / câu hỏi chưa được trả lời.
-- [ ] Phần 4 có ≥ 2 câu hỏi cụ thể cho nhóm khác.
-- [ ] Phần 5 có ≥ 2 bài học rút ra, kèm lý do và cách áp dụng lần sau.
+### Bài học về Phương pháp phân tích (Research Rigor)
+- **Bằng chứng là tối thượng**: Mọi nhận định nếu không có số liệu (S-xx) kèm theo sẽ rất yếu khi trình bày với Stakeholders.
+- Cần phân biệt rõ giữa cảm giác người dùng (Perception) và dữ liệu thực tế (Hard data).

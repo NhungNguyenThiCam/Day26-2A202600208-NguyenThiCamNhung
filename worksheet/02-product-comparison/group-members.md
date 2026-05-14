@@ -17,27 +17,27 @@ File này khai báo 2 thành viên trong nhóm + phân công thực hiện.
 
 | # | Mã học viên | Họ tên đầy đủ | Phân công chính |
 |---|---|---|---|
-| 1 | A20-XXXXX | [...] | [...] |
-| 2 | A20-XXXXX | [...] | [...] |
+| 1 | A20-00208 | Nguyễn Thị Cẩm Nhung | Nghiên cứu Perplexity AI, thực hiện screenshot, phân tích Product Moment & Workflow |
+| 2 | A20-XXXXX | [Tên thành viên nhóm] | Nghiên cứu SearchGPT (Đối thủ), thực hiện screenshot, phân tích Business Signal & Product Judgment |
 
 ---
 
 ## Nhiệm vụ thử nghiệm chung
 
-[Mô tả 1-2 câu nhiệm vụ chung mà cả 2 thành viên cùng test trên 2 sản phẩm. Ví dụ: "Viết bản tóm tắt 200 từ về tác động của AI lên ngành ed-tech, có dẫn nguồn."]
+Sử dụng cùng một câu hỏi phức tạp về dữ liệu hoặc xu hướng thị trường để so sánh khả năng trích dẫn nguồn và độ chính xác của câu trả lời giữa hai công cụ.
 
-**Ngành chọn**: [A — Tìm kiếm / B — Lập trình / C — Viết lách / D — Nghiên cứu]
+**Ngành chọn**: A — Tìm kiếm (Search)
 
-**Sản phẩm A**: [tên + URL]
+**Sản phẩm A**: Perplexity AI (https://www.perplexity.ai/)
 
-**Sản phẩm B**: [tên + URL]
+**Sản phẩm B**: SearchGPT (OpenAI Search) (https://chatgpt.com/?hints=search)
 
 ---
 
-## Phân chia screenshot
+## Phân chia screenshot (Ít nhất 6 ảnh)
 
-- Sản phẩm A → [Mã học viên nào phụ trách chụp]
-- Sản phẩm B → [Mã học viên nào phụ trách chụp]
+- Sản phẩm A (Perplexity) → A20-00208 (Nguyễn Thị Cẩm Nhung)
+- Sản phẩm B (SearchGPT) → [Mã học viên thành viên nhóm]
 
 ---
 
