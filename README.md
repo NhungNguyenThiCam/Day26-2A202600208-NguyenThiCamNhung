@@ -1,7 +1,9 @@
 # Day 26 — AI Product Strategy (Case Analysis & Comparison)
 
-**Học viên:** Nguyễn Thị Cẩm Nhung  
-**Mã học viên:** A20-00208
+**Thành viên nhóm:**
+1. Nguyễn Thị Cẩm Nhung - 2A202600208
+2. Nguyễn Thanh Bình - 2A202600484
+3. Nguyễn Hoàng Việt Hùng - 2A202600164
 
 ---
 
@@ -12,7 +14,7 @@
 - Vận dụng Framework Lens 1 (Four Fits, Big Squeeze).
 
 ### 2. [Lab 2: So sánh & Đánh giá 2 sản phẩm AI (Nhóm)](./worksheet/02-product-comparison/)
-- Phân tích so sánh giữa **Perplexity AI** và **SearchGPT** trong ngành **Tìm kiếm (Search)**.
+- Phân tích so sánh giữa **Perplexity AI**, **Google Gemini** và **GPT** trong ngành **Tìm kiếm (Search)**.
 - Đánh giá Product Moment, Workflow và Business Signal.
 
 ### 3. [Lab 3: Ghi chú buổi thuyết trình & Reflection (Cá nhân)](./worksheet/03-takenotes.md)

@@ -17,27 +17,30 @@ File này khai báo 2 thành viên trong nhóm + phân công thực hiện.
 
 | # | Mã học viên | Họ tên đầy đủ | Phân công chính |
 |---|---|---|---|
-| 1 | A20-00208 | Nguyễn Thị Cẩm Nhung | Nghiên cứu Perplexity AI, thực hiện screenshot, phân tích Product Moment & Workflow |
-| 2 | A20-XXXXX | [Tên thành viên nhóm] | Nghiên cứu SearchGPT (Đối thủ), thực hiện screenshot, phân tích Business Signal & Product Judgment |
+| 1 | 2A202600208 | Nguyễn Thị Cẩm Nhung | Nghiên cứu Perplexity AI, Chụp ảnh màn hình & Phân tích S1-S5 cho Perplexity |
+| 2 | 2A202600484 | Nguyễn Thanh Bình | Nghiên cứu GPT (ChatGPT), Chụp ảnh màn hình & Phân tích S1-S5 cho GPT |
+| 3 | 2A202600164 | Nguyễn Hoàng Việt Hùng | Nghiên cứu Google Gemini, Chụp ảnh màn hình & Phân tích S1-S5 cho Gemini|
 
 ---
 
 ## Nhiệm vụ thử nghiệm chung
 
-Sử dụng cùng một câu hỏi phức tạp về dữ liệu hoặc xu hướng thị trường để so sánh khả năng trích dẫn nguồn và độ chính xác của câu trả lời giữa hai công cụ.
+"So sánh chi phí vận hành và hiệu quả của xe điện vs xe xăng tại thị trường Việt Nam năm 2024, có dẫn nguồn từ các báo cáo ngành."
 
-**Ngành chọn**: A — Tìm kiếm (Search)
+**Ngành chọn**: A — Tìm kiếm
 
 **Sản phẩm A**: Perplexity AI (https://www.perplexity.ai/)
 
-**Sản phẩm B**: SearchGPT (OpenAI Search) (https://chatgpt.com/?hints=search)
+**Sản phẩm B**: Google Gemini (https://gemini.google.com/)
+
+**Sản phẩm C**: GPT (ChatGPT) (https://chatgpt.com/)
 
 ---
 
-## Phân chia screenshot (Ít nhất 6 ảnh)
-
-- Sản phẩm A (Perplexity) → A20-00208 (Nguyễn Thị Cẩm Nhung)
-- Sản phẩm B (SearchGPT) → [Mã học viên thành viên nhóm]
+## Phân chia screenshot (Ít nhất 9 ảnh)
+- Sản phẩm A (Perplexity) → 2A202600208 (Nguyễn Thị Cẩm Nhung)
+- Sản phẩm B (Google Gemini) → 2A202600164 (Nguyễn Hoàng Việt Hùng)
+- Sản phẩm C (GPT) → 2A202600484 (Nguyễn Thanh Bình)
 
 ---
 

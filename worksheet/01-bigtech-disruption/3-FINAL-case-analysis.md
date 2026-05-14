@@ -25,7 +25,7 @@ Quy tắc khi viết:
 
 - **Tên case (sản phẩm / công ty)**: Chegg (CHGG)
 - **Big tech AI tạo áp lực**: ChatGPT (OpenAI)
-- **Tác giả**: A20-00208 — Nguyễn Thị Cẩm Nhung
+- **Tác giả**: 2A202600208 — Nguyễn Thị Cẩm Nhung
 - **Ngày phân tích**: 2024-05-21
 - **Phiên bản**: v1
 
